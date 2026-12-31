@@ -9,12 +9,12 @@
 [![GitHub](https://img.shields.io/badge/GitHub-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alan4002)
 ![Profile views](https://komarev.com/ghpvc/?username=alan4002&color=7c3aed&style=for-the-badge)
 
-<img width="100%" src="./assets/terminal.svg" alt="Terminal boot sequence" />
+<img width="100%" src="./terminal.svg" alt="Terminal boot sequence" />
 
 </div>
 
 <br/>
-<div align="center"><img width="100%" src="./assets/divider.svg" alt="" /></div>
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 <br/>
 
 ## 🧑‍🚀 About Me
@@ -30,7 +30,7 @@ status: 🟢 Open to software development opportunities
 ```
 
 <br/>
-<div align="center"><img width="100%" src="./assets/divider.svg" alt="" /></div>
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 <br/>
 
 <div align="center">
@@ -49,12 +49,12 @@ status: 🟢 Open to software development opportunities
 
 ![Gemini API](https://img.shields.io/badge/Gemini_API-7C3AED?style=for-the-badge) ![Tavily API](https://img.shields.io/badge/Tavily_API-7C3AED?style=for-the-badge) ![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge) ![LLMs](https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge)
 
-<img width="100%" src="./assets/matrix.svg" alt="" />
+<img width="100%" src="./matrix.svg" alt="" />
 
 </div>
 
 <br/>
-<div align="center"><img width="100%" src="./assets/divider.svg" alt="" /></div>
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 <br/>
 
 ## 🚀 Project Showcase
@@ -62,7 +62,7 @@ status: 🟢 Open to software development opportunities
 <table>
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="./assets/snoopu.svg" alt="🤖 Snoopu: Personal AI Assistant preview" />
+<img width="100%" src="./snoopu.svg" alt="🤖 Snoopu: Personal AI Assistant preview" />
 
 ### 🤖 Snoopu: Personal AI Assistant
 `Python` `Gemini API` `Tavily API`
@@ -76,7 +76,7 @@ status: 🟢 Open to software development opportunities
 
 </td>
 <td width="50%" valign="top">
-<img width="100%" src="./assets/jobagent.svg" alt="💼 Job Discovery & CV Agent preview" />
+<img width="100%" src="./jobagent.svg" alt="💼 Job Discovery & CV Agent preview" />
 
 ### 💼 Job Discovery & CV Agent
 `AI Agent` `Automation`
@@ -91,7 +91,7 @@ status: 🟢 Open to software development opportunities
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="./assets/wedding.svg" alt="💍 Wedding Point preview" />
+<img width="100%" src="./wedding.svg" alt="💍 Wedding Point preview" />
 
 ### 💍 Wedding Point
 `Python` `SQL` `Bootstrap` `JavaScript`
@@ -104,7 +104,7 @@ status: 🟢 Open to software development opportunities
 
 </td>
 <td width="50%" valign="top">
-<img width="100%" src="./assets/medicine.svg" alt="💊 Medicine Website preview" />
+<img width="100%" src="./medicine.svg" alt="💊 Medicine Website preview" />
 
 ### 💊 Medicine Website
 `Python` `SQL` `JavaScript` `Bootstrap`
@@ -120,7 +120,7 @@ status: 🟢 Open to software development opportunities
 </table>
 
 <br/>
-<div align="center"><img width="100%" src="./assets/divider.svg" alt="" /></div>
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 <br/>
 
 <div align="center">
@@ -134,7 +134,7 @@ status: 🟢 Open to software development opportunities
 <img width="100%" src="https://raw.githubusercontent.com/alan4002/alan4002/output/snake-dark.svg" alt="Contribution snake" />
 
 <br/>
-<div align="center"><img width="100%" src="./assets/divider.svg" alt="" /></div>
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 <br/>
 
 ## 📊 Developer Dashboard
@@ -148,7 +148,7 @@ status: 🟢 Open to software development opportunities
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alan4002&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 
 <br/>
-<div align="center"><img width="100%" src="./assets/divider.svg" alt="" /></div>
+<div align="center"><img width="100%" src="./divider.svg" alt="" /></div>
 <br/>
 
 ## 📡 Let's Build Something
